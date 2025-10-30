@@ -1,5 +1,11 @@
-## Hi there 👋
+## Hi there 👋 I'm Matt(or Matty)
 
+BSIT Student & Aspiring Developer
+
+I'm an undergraduate student pursuing a Bachelor of Science in Information Technology (BSIT) right here in the Philippines.
+
+"I don't know much but I'm eager to learn"
+-- Sun Tzu
 <!--
 **mattyap23/mattyap23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
